@@ -1,1 +1,0 @@
-# Beauty-Wellness-Week-2
